@@ -1,0 +1,14 @@
+{
+  "name": "elevator-game",
+  "version": "1.0.0",
+  "description": "My own hand made simple solution to elevator saga game",
+  "scripts": {
+		"build": "esbuild solution.ts --bundle --global-name=solution --footer:js=\"solution.default\" --outfile=dist/solution.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
